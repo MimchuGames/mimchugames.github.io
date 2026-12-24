@@ -1,0 +1,59 @@
+*{box-sizing:border-box}
+:root{--ink:#482346;--cream:#fff9ed;--berry:#9c3752;--jam:#b03c53;--gold:#ffcf6c}
+body{margin:0;background:var(--cream);color:var(--ink);font:17px/1.6 ui-rounded,'Trebuchet MS',system-ui,sans-serif}
+a{color:var(--berry);text-underline-offset:4px}
+a:focus-visible,summary:focus-visible{outline:3px solid #8353ca;outline-offset:5px}
+.wrap,header,footer{width:min(1120px,89%);margin:auto}
+header,nav,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:24px}
+header{padding:16px 0}
+header img{width:87px;display:block}
+nav a,footer a{color:inherit;text-decoration:none;font-weight:700;font-size:16px}
+nav a:hover,footer a:hover,[aria-current]{color:var(--berry);text-decoration:underline;text-decoration-thickness:2px}
+nav{gap:36px}
+.hero{display:grid;grid-template-columns:47% 49%;justify-content:space-between;align-items:center;padding:30px 0 85px}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{font-family:Georgia,'Times New Roman',serif;line-height:1.02;letter-spacing:-.045em}
+h1{font-size:clamp(66px,8.55vw,112px);line-height:.91}
+h1 span{display:block;color:var(--jam);font-style:italic}
+h2{font-size:clamp(39px,4.6vw,62px)}
+h3{font-size:29px;letter-spacing:-.025em}
+.eyebrow{font-size:13px;letter-spacing:.15em;font-weight:850;color:var(--berry);text-transform:uppercase;margin-bottom:20px}
+.hero p:not(.eyebrow){max-width:415px;font-size:19px;margin:24px 0 30px}
+.button{border:2px solid var(--ink);border-radius:99px;display:inline-block;text-decoration:none;color:var(--ink);font-weight:bold;background:var(--gold);padding:13px 24px;box-shadow:0 4px var(--ink)}
+.button:hover{background:#ffdc94;transform:translateY(-2px)}
+.art{position:relative;isolation:isolate}
+.art img{width:100%;display:block;border-radius:48% 48% 9% 9%;outline:3px solid #60333b;border:8px solid #fff4d8;box-shadow:0 11px #efb587}
+.art:before,.art:after{position:absolute;content:'✦';color:#ffd468;-webkit-text-stroke:2px #773f36;font-size:70px;line-height:1;top:7%;left:4%;transform:rotate(-10deg)}
+.art:after{font-size:54px;top:61%;left:96%;color:#ffe19b}
+.tag{position:absolute;bottom:6%;left:-5%;padding:8px 23px;background:#fff4ca;border:2px solid #70384a;transform:rotate(-6deg);box-shadow:0 3px #70384a;border-radius:12px;font:bold italic clamp(20px,2.5vw,32px) Georgia}
+.band{background:#ffe3d7;padding:75px 0;position:relative}
+.band:before{content:'';position:absolute;inset:-15px 0 auto;height:16px;background:radial-gradient(circle at 50% 100%,#ffe3d7 15px,transparent 16px) 0 0/32px 16px}
+.row{justify-content:space-evenly;gap:55px}
+.row>div{max-width:490px}
+.phone{width:260px;max-width:74%;border:8px solid var(--ink);border-radius:38px;box-shadow:10px 11px #eaac9b}
+.row h3{margin-top:27px;font-size:25px}
+.row h3+p{margin-top:6px}
+.album{text-align:center;padding:85px 0}
+.album p{max-width:560px;margin:18px auto 30px}
+.pics{display:flex;justify-content:center;gap:4%;margin:42px 0}
+.pics img{width:41%;max-width:385px;border:8px solid white;box-shadow:0 3px 14px #53283729;transform:rotate(-3deg);border-radius:5px}
+.pics img+img{transform:rotate(3deg)}
+footer{padding:27px 0;border-top:1px solid #dcbfb2;font-size:14px}
+footer div{display:flex;gap:18px}
+.paper{width:min(730px,89%);margin:45px auto 90px}
+.paper h1{font-size:clamp(48px,7vw,78px);margin:14px 0 25px}
+.paper h2{font-size:31px;letter-spacing:-.02em;margin:36px 0 12px}
+.paper p{margin:14px 0;overflow-wrap:anywhere}
+details{border-bottom:1px solid #dfcaba;padding:16px 0}
+summary{cursor:pointer;font-weight:bold}
+details[open] summary{color:var(--berry)}
+.help{width:120px;float:right;margin-left:20px}
+@media(max-width:760px){
+header img{width:64px}nav{gap:18px}nav a,footer a{font-size:14px}
+.hero{grid-template-columns:1fr;text-align:center;padding:25px 0 64px;gap:46px}
+.hero h1{font-size:clamp(64px,17vw,92px)}.hero p:not(.eyebrow){margin:20px auto 23px;font-size:17px}
+.art{width:91%;max-width:420px;margin:auto}.art:after{font-size:36px}.art:before{font-size:47px}
+.row,footer{flex-direction:column;gap:30px}.row>a{order:2;text-align:center}.band,.album{padding:55px 0}
+.pics img{width:46%;border-width:5px}.help{width:76px;margin-left:8px}
+footer{gap:10px}.paper{margin-top:28px}.eyebrow{font-size:11px}
+}
